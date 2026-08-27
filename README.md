@@ -69,7 +69,8 @@ The backend can be deployed to Render with build command `cd backend && npm inst
 
 ## Pull Request and Demonstration
 
-**GitHub PR:** Pending publication  
+**GitHub repository:** https://github.com/ijajahmads121/ai-chatbot-challenge-7  
+**GitHub PR:** https://github.com/ijajahmads121/ai-chatbot-challenge-7/pull/1  
 **Video:** Pending recording and Google Drive upload. Sharing will be set to **Anyone with the link can view**.
 
 ## Security Checklist
